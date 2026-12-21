@@ -1,0 +1,6 @@
+get SKU-1001
+get SKU-2045
+get SKU-1001
+get SKU-3300
+get SKU-9999
+get SKU-2045
