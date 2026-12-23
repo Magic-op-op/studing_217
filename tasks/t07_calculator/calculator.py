@@ -1,3 +1,4 @@
+#Задача 7. Калькулятор
 import re
 import sys
 from decimal import Decimal, DecimalException, ROUND_HALF_UP, localcontext
